@@ -1,0 +1,4 @@
+login_host: #ip address
+login_password: ExpenseApp1
+login_user: root
+DB_Host: #db private ip address

@@ -1,0 +1,5 @@
+- name: db server configuration
+  become: yes
+  hosts: backend
+  roles:
+  - backend
